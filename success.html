@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Login Successful</title>
+
+    <style>
+
+        * {
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: #f4f0f7;
+        }
+
+        .success-container {
+            background: white;
+            padding: 45px;
+            width: 500px;
+            max-width: 90%;
+            text-align: center;
+            border-radius: 12px;
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+        }
+
+        .success-icon {
+            width: 80px;
+            height: 80px;
+            line-height: 80px;
+            margin: auto;
+            border-radius: 50%;
+            background: #198754;
+            color: white;
+            font-size: 45px;
+        }
+
+        h1 {
+            color: #198754;
+        }
+
+        p {
+            color: #555;
+            line-height: 1.6;
+        }
+
+        button {
+            margin-top: 20px;
+            padding: 12px 35px;
+            background: #7f35b2;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #582382;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <div class="success-container">
+
+        <div class="success-icon">&#10003;</div>
+
+        <h1 id="loginStatus">Login Successful</h1>
+
+        <p id="successMessage">
+            You have successfully logged into the demonstration portal.
+        </p>
+
+        <p>
+            Welcome to the Application Dashboard.
+        </p>
+
+        <button id="logoutButton"
+                onclick="window.location.replace('index.html')">
+            Logout
+        </button>
+
+    </div>
+
+</body>
+
+</html>
